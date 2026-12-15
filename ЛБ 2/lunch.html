@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Соберите бизнес-ланч Food Construct: супы, основные блюда и напитки с доставкой по Москве.">
+  <meta name="theme-color" content="#f5f8f0">
+  <title>Собрать ланч — Food Construct</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./lunch.css">
+</head>
+<body class="lunch-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#top" aria-label="Food Construct — на главную">Food <span>Construct</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html#about">О нас</a>
+        <a class="active" href="lunch.html" aria-current="page">Собрать ланч</a>
+        <a href="index.html#order">Заказы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+    </div>
+  </header>
+
+  <main class="lunch-main" id="top">
+    <div class="container">
+      <section class="lunch-intro" aria-labelledby="lunch-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Меню Food Construct</p>
+        <h1 class="lunch-page-title" id="lunch-title">Соберите свой <span>идеальный ланч</span></h1>
+        <p class="lunch-lead">Выберите суп, основное блюдо и напиток. Все позиции готовятся из свежих продуктов и подходят для вкусного обеда в течение рабочего дня.</p>
+        <div class="lunch-status" role="status" aria-live="polite">
+          В заказе: <strong id="cart-count">0</strong> позиций
+          <span id="cart-message">Выберите блюда из меню</span>
+        </div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="soups-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Первое блюдо</p>
+            <h2 id="soups-title">Супы</h2>
+          </div>
+          <p>Тёплые и сытные варианты для начала обеда.</p>
+        </div>
+        <div class="dishes-grid">
+          <div class="dish-card">
+            <img src="./assets/dishes/soup-pumpkin.jpg" alt="Тыквенный крем-суп со сливками и тыквенными семечками" width="800" height="800">
+            <p class="dish-price">220 ₽</p>
+            <p class="dish-name">Крем-суп из тыквы</p>
+            <p class="dish-weight">280 г</p>
+            <button class="add-button" type="button" data-name="Крем-суп из тыквы">Добавить</button>
+          </div>
+          <div class="dish-card">
+            <img src="./assets/dishes/soup-borscht.jpg" alt="Красный борщ со сметаной и зеленью" width="800" height="800">
+            <p class="dish-price">240 ₽</p>
+            <p class="dish-name">Борщ со сметаной</p>
+            <p class="dish-weight">300 г</p>
+            <button class="add-button" type="button" data-name="Борщ со сметаной">Добавить</button>
+          </div>
+          <div class="dish-card">
+            <img src="./assets/dishes/soup-chicken-noodle.jpg" alt="Куриный суп с лапшой и овощами" width="800" height="800">
+            <p class="dish-price">230 ₽</p>
+            <p class="dish-name">Куриный суп с лапшой</p>
+            <p class="dish-weight">300 г</p>
+            <button class="add-button" type="button" data-name="Куриный суп с лапшой">Добавить</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="mains-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Сытная часть обеда</p>
+            <h2 id="mains-title">Основные блюда</h2>
+          </div>
+          <p>Горячие блюда, которые зарядят энергией на вторую половину дня.</p>
+        </div>
+        <div class="dishes-grid">
+          <div class="dish-card">
+            <img src="./assets/dishes/main-teriyaki.jpg" alt="Курица терияки с рисом и кунжутом" width="800" height="800">
+            <p class="dish-price">390 ₽</p>
+            <p class="dish-name">Курица терияки с рисом</p>
+            <p class="dish-weight">320 г</p>
+            <button class="add-button" type="button" data-name="Курица терияки с рисом">Добавить</button>
+          </div>
+          <div class="dish-card">
+            <img src="./assets/dishes/main-salmon.jpg" alt="Запечённый лосось с овощами и лимоном" width="800" height="800">
+            <p class="dish-price">490 ₽</p>
+            <p class="dish-name">Лосось с овощами</p>
+            <p class="dish-weight">310 г</p>
+            <button class="add-button" type="button" data-name="Лосось с овощами">Добавить</button>
+          </div>
+          <div class="dish-card">
+            <img src="./assets/dishes/main-cutlet.jpg" alt="Домашняя котлета с картофельным пюре и салатом" width="800" height="800">
+            <p class="dish-price">360 ₽</p>
+            <p class="dish-name">Домашняя котлета с пюре</p>
+            <p class="dish-weight">330 г</p>
+            <button class="add-button" type="button" data-name="Домашняя котлета с пюре">Добавить</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-category drinks-category" aria-labelledby="drinks-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Освежающее дополнение</p>
+            <h2 id="drinks-title">Напитки</h2>
+          </div>
+          <p>Добавьте к обеду ягодный напиток, сок или домашний лимонад.</p>
+        </div>
+        <div class="dishes-grid">
+          <div class="dish-card">
+            <img src="./assets/dishes/drink-berry-mors.jpg" alt="Ягодный морс в прозрачном стакане" width="800" height="800">
+            <p class="dish-price">120 ₽</p>
+            <p class="dish-name">Ягодный морс</p>
+            <p class="dish-weight">250 мл</p>
+            <button class="add-button" type="button" data-name="Ягодный морс">Добавить</button>
+          </div>
+          <div class="dish-card">
+            <img src="./assets/dishes/drink-orange-juice.jpg" alt="Свежевыжатый апельсиновый сок" width="800" height="800">
+            <p class="dish-price">150 ₽</p>
+            <p class="dish-name">Апельсиновый сок</p>
+            <p class="dish-weight">250 мл</p>
+            <button class="add-button" type="button" data-name="Апельсиновый сок">Добавить</button>
+          </div>
+          <div class="dish-card">
+            <img src="./assets/dishes/drink-lemonade.jpg" alt="Домашний лимонад с лимоном и мятой" width="800" height="800">
+            <p class="dish-price">140 ₽</p>
+            <p class="dish-name">Лимонад с мятой</p>
+            <p class="dish-weight">300 мл</p>
+            <button class="add-button" type="button" data-name="Лимонад с мятой">Добавить</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="lunch-bottom-cta" aria-label="Переход на главную страницу">
+        <div>
+          <p class="eyebrow">Food Construct</p>
+          <h2>Вкусный обед — это просто</h2>
+          <p>Посмотрите, как мы работаем, и узнайте больше о доставке.</p>
+        </div>
+        <a class="button button-light" href="index.html#about">О компании <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-main">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="index.html#top">Food <span>Construct</span></a>
+        <p>Вкусные бизнес-ланчи с доставкой по Москве.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Контакты</h2>
+        <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+        <p><a href="mailto:hello@foodconstruct.ru">hello@foodconstruct.ru</a></p>
+        <p>Москва, доставка по городу</p>
+      </div>
+      <div class="footer-hours">
+        <h2>Время работы</h2>
+        <p>Понедельник — пятница</p>
+        <p>09:00 — 18:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Food Construct. Учебный проект.</p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const addButtons = document.querySelectorAll('.add-button');
+    const cartCount = document.querySelector('#cart-count');
+    const cartMessage = document.querySelector('#cart-message');
+    let selectedCount = 0;
+
+    addButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        selectedCount += 1;
+        cartCount.textContent = selectedCount;
+        cartMessage.textContent = `Добавлено: ${button.dataset.name}`;
+        button.textContent = 'Добавить ещё';
+        button.classList.add('is-added');
+      });
+    });
+  </script>
+</body>
+</html>
