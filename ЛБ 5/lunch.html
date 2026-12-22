@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Соберите бизнес-ланч Food Construct: супы, основные блюда и напитки с доставкой по Москве.">
+  <meta name="theme-color" content="#f5f8f0">
+  <title>Собрать ланч — Food Construct</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./lunch.css">
+</head>
+<body class="lunch-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#top" aria-label="Food Construct — на главную">Food <span>Construct</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html#about">О нас</a>
+        <a class="active" href="lunch.html" aria-current="page">Собрать ланч</a>
+        <a href="#order-form">Заказы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+    </div>
+  </header>
+
+  <noscript><p class="noscript-message">Для отображения меню и работы выбора блюд включите JavaScript в браузере.</p></noscript>
+  <main class="lunch-main" id="top">
+    <div class="container">
+      <section class="lunch-intro" aria-labelledby="lunch-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Меню Food Construct</p>
+        <h1 class="lunch-page-title" id="lunch-title">Соберите свой <span>идеальный ланч</span></h1>
+        <p class="lunch-lead">Выберите блюда из пяти категорий и при необходимости используйте фильтры. Выбранные позиции сохраняются в заказе, даже если вы скроете их фильтром.</p>
+        <div class="lunch-status" role="status" aria-live="polite">
+          В заказе: <strong id="cart-count">0</strong> <span id="cart-count-word">позиций</span>
+          <span id="cart-message">Выберите блюда из меню</span>
+        </div>
+      </section>
+
+            <section class="menu-category" aria-labelledby="soup-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Первое блюдо</p>
+            <h2 id="soup-title">Супы</h2>
+          </div>
+          <p>Тёплые и сытные варианты для начала обеда.</p>
+        </div>
+        <div class="filter-group" data-filter-group="soup" role="group" aria-label="Фильтры категории «Супы»">
+          <button class="filter-button" type="button" data-kind="fish" aria-pressed="false">Рыбный</button>
+          <button class="filter-button" type="button" data-kind="meat" aria-pressed="false">Мясной</button>
+          <button class="filter-button" type="button" data-kind="veg" aria-pressed="false">Вегетарианский</button>
+        </div>
+        <div class="dishes-grid" id="soup-list" data-category="soup"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="main-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Сытная часть обеда</p>
+            <h2 id="main-title">Основные блюда</h2>
+          </div>
+          <p>Горячие блюда, которые зарядят энергией на вторую половину дня.</p>
+        </div>
+        <div class="filter-group" data-filter-group="main" role="group" aria-label="Фильтры категории «Основные блюда»">
+          <button class="filter-button" type="button" data-kind="fish" aria-pressed="false">Рыбное</button>
+          <button class="filter-button" type="button" data-kind="meat" aria-pressed="false">Мясное</button>
+          <button class="filter-button" type="button" data-kind="veg" aria-pressed="false">Вегетарианское</button>
+        </div>
+        <div class="dishes-grid" id="main-list" data-category="main"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="salad-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Лёгкое дополнение</p>
+            <h2 id="salad-title">Салаты и стартеры</h2>
+          </div>
+          <p>Свежие салаты и закуски к вашему обеду.</p>
+        </div>
+        <div class="filter-group" data-filter-group="salad" role="group" aria-label="Фильтры категории «Салаты и стартеры»">
+          <button class="filter-button" type="button" data-kind="fish" aria-pressed="false">Рыбный</button>
+          <button class="filter-button" type="button" data-kind="meat" aria-pressed="false">Мясной</button>
+          <button class="filter-button" type="button" data-kind="veg" aria-pressed="false">Вегетарианский</button>
+        </div>
+        <div class="dishes-grid" id="salad-list" data-category="salad"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="drink-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Освежающее дополнение</p>
+            <h2 id="drink-title">Напитки</h2>
+          </div>
+          <p>Холодные и горячие напитки к любому блюду.</p>
+        </div>
+        <div class="filter-group" data-filter-group="drink" role="group" aria-label="Фильтры категории «Напитки»">
+          <button class="filter-button" type="button" data-kind="cold" aria-pressed="false">Холодный</button>
+          <button class="filter-button" type="button" data-kind="hot" aria-pressed="false">Горячий</button>
+        </div>
+        <div class="dishes-grid" id="drink-list" data-category="drink"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="dessert-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Сладкое завершение</p>
+            <h2 id="dessert-title">Десерты</h2>
+          </div>
+          <p>Небольшое угощение или полноценный десерт после обеда.</p>
+        </div>
+        <div class="filter-group" data-filter-group="dessert" role="group" aria-label="Фильтры категории «Десерты»">
+          <button class="filter-button" type="button" data-kind="small" aria-pressed="false">Маленькая порция</button>
+          <button class="filter-button" type="button" data-kind="medium" aria-pressed="false">Средняя порция</button>
+          <button class="filter-button" type="button" data-kind="large" aria-pressed="false">Большая порция</button>
+        </div>
+        <div class="dishes-grid" id="dessert-list" data-category="dessert"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <section class="order-form-section" id="order-form" aria-labelledby="order-form-title">
+    <div class="container">
+      <div class="order-form-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Остался последний шаг</p>
+        <h2 id="order-form-title">Сделать <span>заказ</span></h2>
+        <p>Выберите блюда, заполните контактные данные — и мы подготовим ваш обед.</p>
+      </div>
+
+      <form class="order-form" action="https://httpbin.org/post" method="post" accept-charset="UTF-8">
+        <div class="order-form-grid">
+          <section class="order-form-panel" aria-labelledby="order-details-title">
+            <h3 class="form-panel-title" id="order-details-title">Ваш заказ</h3>
+
+            <div class="order-summary" id="order-summary" aria-live="polite" aria-atomic="true">
+              <p class="order-empty" id="order-empty">Ничего не выбрано</p>
+
+              <div class="order-summary-category" data-summary-category="soup" hidden>
+                <h4>Суп</h4>
+                <p data-summary-value="soup">Суп не выбран</p>
+              </div>
+
+              <div class="order-summary-category" data-summary-category="main" hidden>
+                <h4>Главное блюдо</h4>
+                <p data-summary-value="main">Блюдо не выбрано</p>
+              </div>
+
+              <div class="order-summary-category" data-summary-category="salad" hidden>
+                <h4>Салат или стартер</h4>
+                <p data-summary-value="salad">Салат или стартер не выбран</p>
+              </div>
+
+              <div class="order-summary-category" data-summary-category="drink" hidden>
+                <h4>Напиток</h4>
+                <p data-summary-value="drink">Напиток не выбран</p>
+              </div>
+
+              <div class="order-summary-category" data-summary-category="dessert" hidden>
+                <h4>Десерт</h4>
+                <p data-summary-value="dessert">Десерт не выбран</p>
+              </div>
+
+              <div class="order-total" id="order-total" hidden>
+                <h4>Стоимость заказа</h4>
+                <p><span id="order-total-value">0</span> ₽</p>
+              </div>
+            </div>
+
+            <input type="hidden" id="selected-soup" name="soup" disabled>
+            <input type="hidden" id="selected-main" name="main_dish" disabled>
+            <input type="hidden" id="selected-salad" name="salad" disabled>
+            <input type="hidden" id="selected-drink" name="drink" disabled>
+            <input type="hidden" id="selected-dessert" name="dessert" disabled>
+
+            <div class="form-fields order-comment-field">
+              <div class="form-field">
+                <label for="comment">Комментарий к заказу</label>
+                <textarea id="comment" name="comment" rows="5" placeholder="Например, не добавлять лук"></textarea>
+              </div>
+            </div>
+          </section>
+
+          <section class="order-form-panel" aria-labelledby="customer-details-title">
+            <h3 class="form-panel-title" id="customer-details-title">Ваши данные</h3>
+
+            <div class="form-fields">
+              <div class="form-field">
+                <label for="customer-name">Имя</label>
+                <input id="customer-name" name="customer_name" type="text" autocomplete="name" placeholder="Ваше имя" required>
+              </div>
+
+              <div class="form-field">
+                <label for="customer-email">Email</label>
+                <input id="customer-email" name="email" type="email" autocomplete="email" placeholder="example@mail.ru" required>
+              </div>
+
+              <div class="form-checkbox">
+                <input id="newsletter" name="newsletter" type="checkbox" value="yes" checked>
+                <label for="newsletter">Получать информацию о новинках и акциях</label>
+              </div>
+
+              <div class="form-field">
+                <label for="customer-phone">Номер телефона</label>
+                <input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+              </div>
+
+              <div class="form-field">
+                <label for="delivery-address">Адрес доставки</label>
+                <input id="delivery-address" name="address" type="text" autocomplete="street-address" placeholder="Улица, дом, квартира" required>
+              </div>
+
+              <fieldset class="delivery-choice">
+                <legend>Время доставки</legend>
+                <div class="radio-options">
+                  <label class="radio-option" for="delivery-asap">
+                    <input id="delivery-asap" name="delivery_time_choice" type="radio" value="asap" required>
+                    <span>Как можно скорее</span>
+                  </label>
+                  <label class="radio-option" for="delivery-scheduled">
+                    <input id="delivery-scheduled" name="delivery_time_choice" type="radio" value="scheduled" required>
+                    <span>К указанному времени</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-field">
+                <label for="delivery-time">Укажите время доставки</label>
+                <input id="delivery-time" name="delivery_time" type="time" min="07:00" max="23:00" step="300">
+                <small class="field-hint">Доступное время: с 07:00 до 23:00, шаг — 5 минут.</small>
+              </div>
+            </div>
+          </section>
+
+          <div class="form-actions">
+            <button class="form-button form-button-reset" type="reset">Сбросить</button>
+            <button class="form-button form-button-submit" type="submit">Отправить заказ <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-main">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="index.html#top">Food <span>Construct</span></a>
+        <p>Вкусные бизнес-ланчи с доставкой по Москве.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Контакты</h2>
+        <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+        <p><a href="mailto:hello@foodconstruct.ru">hello@foodconstruct.ru</a></p>
+        <p>Москва, доставка по городу</p>
+      </div>
+      <div class="footer-hours">
+        <h2>Время работы</h2>
+        <p>Понедельник — пятница</p>
+        <p>09:00 — 18:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Food Construct. Учебный проект.</p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="./js/dishes.js"></script>
+  <script src="./js/render-dishes.js"></script>
+  <script src="./js/order.js"></script>
+  <script src="./js/filters.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
