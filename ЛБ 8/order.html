@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оформление заказа Food Construct. Проверьте состав ланча и укажите данные для доставки.">
+  <meta name="theme-color" content="#f5f8f0">
+  <title>Оформить заказ — Food Construct</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./lunch.css">
+</head>
+<body class="lunch-page order-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#top" aria-label="Food Construct — на главную">Food <span>Construct</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html#about">О нас</a>
+        <a href="lunch.html">Собрать ланч</a>
+        <a class="active" href="order.html" aria-current="page">Оформить заказ</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+    </div>
+  </header>
+
+  <main class="order-page-main">
+    <div class="container">
+      <section class="lunch-intro order-page-intro" aria-labelledby="order-page-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Остался последний шаг</p>
+        <h1 class="lunch-page-title" id="order-page-title">Оформить <span>заказ</span></h1>
+        <p class="lunch-lead">Проверьте выбранные блюда, укажите данные для доставки и отправьте заказ.</p>
+        <p class="menu-load-status" id="order-load-status" role="status" aria-live="polite">
+          Загружаем состав заказа…
+        </p>
+      </section>
+
+      <section class="order-composition-section" aria-labelledby="composition-title">
+        <div class="category-heading order-section-heading">
+          <div>
+            <p class="eyebrow">Проверьте выбранные позиции</p>
+            <h2 id="composition-title">Состав заказа</h2>
+          </div>
+          <a class="order-back-link" href="lunch.html">← Вернуться к меню</a>
+        </div>
+
+        <p class="order-empty-state" id="order-empty-state" hidden>
+          Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу
+          <a href="lunch.html">Собрать ланч</a>.
+        </p>
+        <div class="order-dishes-grid" id="order-dishes-list"></div>
+      </section>
+
+      <section class="order-form-section order-checkout-section" aria-labelledby="checkout-form-title">
+        <div class="order-form-heading">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Данные для доставки</p>
+          <h2 id="checkout-form-title">Оформление <span>заказа</span></h2>
+          <p>Проверьте итоговую стоимость и заполните контактные данные.</p>
+        </div>
+
+        <form class="order-form" id="checkout-form" novalidate>
+          <div class="order-form-grid">
+            <section class="order-form-panel" aria-labelledby="checkout-summary-title">
+              <h3 class="form-panel-title" id="checkout-summary-title">Ваш заказ</h3>
+
+              <div class="checkout-summary-list" aria-live="polite">
+                <div class="checkout-summary-row">
+                  <span>Суп</span>
+                  <span class="checkout-summary-value" data-order-line="soup">Не выбран</span>
+                  <strong data-order-price="soup">—</strong>
+                </div>
+                <div class="checkout-summary-row">
+                  <span>Главное блюдо</span>
+                  <span class="checkout-summary-value" data-order-line="main">Не выбрано</span>
+                  <strong data-order-price="main">—</strong>
+                </div>
+                <div class="checkout-summary-row">
+                  <span>Салат или стартер</span>
+                  <span class="checkout-summary-value" data-order-line="salad">Не выбран</span>
+                  <strong data-order-price="salad">—</strong>
+                </div>
+                <div class="checkout-summary-row">
+                  <span>Напиток</span>
+                  <span class="checkout-summary-value" data-order-line="drink">Не выбран</span>
+                  <strong data-order-price="drink">—</strong>
+                </div>
+                <div class="checkout-summary-row">
+                  <span>Десерт</span>
+                  <span class="checkout-summary-value" data-order-line="dessert">Не выбран</span>
+                  <strong data-order-price="dessert">—</strong>
+                </div>
+              </div>
+
+              <div class="order-total checkout-total-row">
+                <h4>Итого</h4>
+                <p><span id="checkout-summary-total">0</span> ₽</p>
+              </div>
+
+              <div class="form-field checkout-comment-field">
+                <label for="comment">Комментарий к заказу</label>
+                <textarea id="comment" name="comment" rows="4" placeholder="Например, не добавлять лук"></textarea>
+              </div>
+            </section>
+
+            <section class="order-form-panel" aria-labelledby="customer-details-title">
+              <h3 class="form-panel-title" id="customer-details-title">Ваши данные</h3>
+
+              <div class="form-fields">
+                <div class="form-field">
+                  <label for="full-name">Имя</label>
+                  <input id="full-name" name="full_name" type="text" autocomplete="name" placeholder="Ваше имя" required>
+                </div>
+
+                <div class="form-field">
+                  <label for="customer-email">Email</label>
+                  <input id="customer-email" name="email" type="email" autocomplete="email" placeholder="example@mail.ru" required>
+                </div>
+
+                <div class="form-checkbox">
+                  <input id="subscribe" name="subscribe" type="checkbox" value="1" checked>
+                  <label for="subscribe">Получать информацию о новинках и акциях</label>
+                </div>
+
+                <div class="form-field">
+                  <label for="customer-phone">Номер телефона</label>
+                  <input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+                </div>
+
+                <div class="form-field">
+                  <label for="delivery-address">Адрес доставки</label>
+                  <input id="delivery-address" name="delivery_address" type="text" autocomplete="street-address" placeholder="Улица, дом, квартира" required>
+                </div>
+
+                <fieldset class="delivery-choice">
+                  <legend>Время доставки</legend>
+                  <div class="radio-options">
+                    <label class="radio-option" for="delivery-now">
+                      <input id="delivery-now" name="delivery_type" type="radio" value="now" required>
+                      <span>Как можно скорее</span>
+                    </label>
+                    <label class="radio-option" for="delivery-by-time">
+                      <input id="delivery-by-time" name="delivery_type" type="radio" value="by_time" required>
+                      <span>К указанному времени</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="form-field" id="delivery-time-field" hidden>
+                  <label for="delivery-time">Укажите время доставки</label>
+                  <input id="delivery-time" name="delivery_time" type="time" min="07:00" max="23:00" step="300">
+                  <small class="field-hint">Доступное время: с 07:00 до 23:00, шаг — 5 минут. Время не может быть раньше текущего.</small>
+                </div>
+              </div>
+            </section>
+
+            <div class="form-actions">
+              <button class="form-button form-button-reset" type="reset">Сбросить данные</button>
+              <button class="form-button form-button-submit" id="submit-order" type="submit">Отправить заказ <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+        </form>
+        <p class="checkout-status" id="checkout-status" role="status" aria-live="polite" hidden></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-main">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="index.html#top">Food <span>Construct</span></a>
+        <p>Вкусные бизнес-ланчи с доставкой по Москве.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Контакты</h2>
+        <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+        <p><a href="mailto:hello@foodconstruct.ru">hello@foodconstruct.ru</a></p>
+        <p>Москва, доставка по городу</p>
+      </div>
+      <div class="footer-hours">
+        <h2>Время работы</h2>
+        <p>Понедельник — пятница</p>
+        <p>09:00 — 18:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Food Construct. Учебный проект.</p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/load-dishes.js"></script>
+  <script src="./js/validation.js"></script>
+  <script src="./js/order-page.js"></script>
+</body>
+</html>
