@@ -1,0 +1,19 @@
+[
+  {
+    "id": 2,
+    "full_name": "Иван Демонстрационный",
+    "email": "ivan.demo@example.com",
+    "subscribe": 0,
+    "phone": "+7 (900) 222-33-44",
+    "delivery_address": "Москва, пр-т Учебный, д. 5",
+    "delivery_type": "now",
+    "comment": "Без салфеток.",
+    "created_at": "2026-12-14T21:59:37+00:00",
+    "updated_at": "2026-12-14T21:59:37+00:00",
+    "student_id": 10001,
+    "main_course_id": 11,
+    "salad_id": 15,
+    "drink_id": 22,
+    "_api_key": "food-construct-demo-key"
+  }
+]

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Соберите бизнес-ланч Food Construct: супы, основные блюда и напитки с доставкой по Москве.">
+  <meta name="theme-color" content="#f5f8f0">
+  <title>Собрать ланч — Food Construct</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./lunch.css">
+</head>
+<body class="lunch-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#top" aria-label="Food Construct — на главную">Food <span>Construct</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html#about">О нас</a>
+        <a class="active" href="lunch.html" aria-current="page">Собрать ланч</a>
+        <a href="order.html">Оформить заказ</a>
+        <a href="orders.html">Заказы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+    </div>
+  </header>
+
+  <noscript><p class="noscript-message">Для отображения меню и работы выбора блюд включите JavaScript в браузере.</p></noscript>
+  <main class="lunch-main" id="top">
+    <div class="container">
+      <section class="lunch-intro" aria-labelledby="lunch-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Меню Food Construct</p>
+        <h1 class="lunch-page-title" id="lunch-title">Соберите свой <span>идеальный ланч</span></h1>
+        <p class="lunch-lead">Выберите блюда из пяти категорий и при необходимости используйте фильтры. Выбранные позиции сохраняются в заказе, даже если вы скроете их фильтром.</p>
+<p class="menu-load-status" id="menu-load-status" role="status" aria-live="polite">
+          Загружаем меню с сервера…
+        </p>
+      </section>
+
+
+      <section class="available-lunches" aria-labelledby="available-lunches-title">
+        <div class="available-lunches-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Готовые сочетания</p>
+            <h2 id="available-lunches-title">Доступные варианты <span>ланча</span></h2>
+          </div>
+          <p>Выберите сочетание по вкусу. Десерт можно добавить к любому варианту.</p>
+        </div>
+
+        <div class="lunch-variants-grid">
+          <article class="lunch-variant-card">
+            <div class="lunch-variant-title">
+              <span class="variant-number">01</span>
+              <h3>Полный обед</h3>
+            </div>
+            <div class="lunch-variant-dishes">
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/soup-pumpkin.jpg" data-preview-category="soup" data-preview-index="0" alt="Крем-суп из тыквы" loading="lazy">
+                <span class="variant-dish-caption">Суп</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/main-teriyaki.jpg" data-preview-category="main" data-preview-index="0" alt="Курица терияки с рисом" loading="lazy">
+                <span class="variant-dish-caption">Главное блюдо</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/salad-greek.jpg" data-preview-category="salad" data-preview-index="0" alt="Греческий салат" loading="lazy">
+                <span class="variant-dish-caption">Салат</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/drink-berry-mors.jpg" data-preview-category="drink" data-preview-index="0" alt="Ягодный морс" loading="lazy">
+                <span class="variant-dish-caption">Напиток</span>
+              </div>
+            </div>
+            <p class="variant-dessert-note">Десерт можно добавить к любому варианту ланча.</p>
+          </article>
+
+          <article class="lunch-variant-card">
+            <div class="lunch-variant-title">
+              <span class="variant-number">02</span>
+              <h3>Сытный обед</h3>
+            </div>
+            <div class="lunch-variant-dishes">
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/soup-borscht.jpg" data-preview-category="soup" data-preview-index="1" alt="Борщ со сметаной" loading="lazy">
+                <span class="variant-dish-caption">Суп</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/main-salmon.jpg" data-preview-category="main" data-preview-index="1" alt="Лосось с овощами" loading="lazy">
+                <span class="variant-dish-caption">Главное блюдо</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/drink-lemonade.jpg" data-preview-category="drink" data-preview-index="1" alt="Домашний лимонад" loading="lazy">
+                <span class="variant-dish-caption">Напиток</span>
+              </div>
+            </div>
+            <p class="variant-dessert-note">Десерт можно добавить к любому варианту ланча.</p>
+          </article>
+
+          <article class="lunch-variant-card">
+            <div class="lunch-variant-title">
+              <span class="variant-number">03</span>
+              <h3>Лёгкий обед</h3>
+            </div>
+            <div class="lunch-variant-dishes">
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/soup-chicken-noodle.jpg" data-preview-category="soup" data-preview-index="2" alt="Куриный суп с лапшой" loading="lazy">
+                <span class="variant-dish-caption">Суп</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/salad-caprese.jpg" data-preview-category="salad" data-preview-index="1" alt="Салат капрезе" loading="lazy">
+                <span class="variant-dish-caption">Салат</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/drink-orange-juice.jpg" data-preview-category="drink" data-preview-index="2" alt="Апельсиновый сок" loading="lazy">
+                <span class="variant-dish-caption">Напиток</span>
+              </div>
+            </div>
+            <p class="variant-dessert-note">Десерт можно добавить к любому варианту ланча.</p>
+          </article>
+
+          <article class="lunch-variant-card">
+            <div class="lunch-variant-title">
+              <span class="variant-number">04</span>
+              <h3>Обед без супа</h3>
+            </div>
+            <div class="lunch-variant-dishes">
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/main-cutlet.jpg" data-preview-category="main" data-preview-index="2" alt="Домашняя котлета с пюре" loading="lazy">
+                <span class="variant-dish-caption">Главное блюдо</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/salad-tuna.jpg" data-preview-category="salad" data-preview-index="2" alt="Салат с тунцом" loading="lazy">
+                <span class="variant-dish-caption">Салат</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/drink-cappuccino.jpg" data-preview-category="drink" data-preview-index="3" alt="Капучино" loading="lazy">
+                <span class="variant-dish-caption">Напиток</span>
+              </div>
+            </div>
+            <p class="variant-dessert-note">Десерт можно добавить к любому варианту ланча.</p>
+          </article>
+
+          <article class="lunch-variant-card">
+            <div class="lunch-variant-title">
+              <span class="variant-number">05</span>
+              <h3>Быстрый обед</h3>
+            </div>
+            <div class="lunch-variant-dishes">
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/main-ratatouille.jpg" data-preview-category="main" data-preview-index="3" alt="Овощной рататуй" loading="lazy">
+                <span class="variant-dish-caption">Главное блюдо</span>
+              </div>
+              <div class="lunch-variant-dish">
+                <img src="./assets/dishes/drink-black-tea.jpg" data-preview-category="drink" data-preview-index="4" alt="Чёрный чай с лимоном" loading="lazy">
+                <span class="variant-dish-caption">Напиток</span>
+              </div>
+            </div>
+            <p class="variant-dessert-note">Десерт можно добавить к любому варианту ланча.</p>
+          </article>
+        </div>
+      </section>
+
+            <section class="menu-category" aria-labelledby="soup-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Первое блюдо</p>
+            <h2 id="soup-title">Супы</h2>
+          </div>
+          <p>Тёплые и сытные варианты для начала обеда.</p>
+        </div>
+        <div class="filter-group" data-filter-group="soup" role="group" aria-label="Фильтры категории «Супы»">
+          <button class="filter-button" type="button" data-kind="fish" aria-pressed="false">Рыбный</button>
+          <button class="filter-button" type="button" data-kind="meat" aria-pressed="false">Мясной</button>
+          <button class="filter-button" type="button" data-kind="veg" aria-pressed="false">Вегетарианский</button>
+        </div>
+        <div class="dishes-grid" id="soup-list" data-category="soup"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="main-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Сытная часть обеда</p>
+            <h2 id="main-title">Основные блюда</h2>
+          </div>
+          <p>Горячие блюда, которые зарядят энергией на вторую половину дня.</p>
+        </div>
+        <div class="filter-group" data-filter-group="main" role="group" aria-label="Фильтры категории «Основные блюда»">
+          <button class="filter-button" type="button" data-kind="fish" aria-pressed="false">Рыбное</button>
+          <button class="filter-button" type="button" data-kind="meat" aria-pressed="false">Мясное</button>
+          <button class="filter-button" type="button" data-kind="veg" aria-pressed="false">Вегетарианское</button>
+        </div>
+        <div class="dishes-grid" id="main-list" data-category="main"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="salad-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Лёгкое дополнение</p>
+            <h2 id="salad-title">Салаты и стартеры</h2>
+          </div>
+          <p>Свежие салаты и закуски к вашему обеду.</p>
+        </div>
+        <div class="filter-group" data-filter-group="salad" role="group" aria-label="Фильтры категории «Салаты и стартеры»">
+          <button class="filter-button" type="button" data-kind="fish" aria-pressed="false">Рыбный</button>
+          <button class="filter-button" type="button" data-kind="meat" aria-pressed="false">Мясной</button>
+          <button class="filter-button" type="button" data-kind="veg" aria-pressed="false">Вегетарианский</button>
+        </div>
+        <div class="dishes-grid" id="salad-list" data-category="salad"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="drink-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Освежающее дополнение</p>
+            <h2 id="drink-title">Напитки</h2>
+          </div>
+          <p>Холодные и горячие напитки к любому блюду.</p>
+        </div>
+        <div class="filter-group" data-filter-group="drink" role="group" aria-label="Фильтры категории «Напитки»">
+          <button class="filter-button" type="button" data-kind="cold" aria-pressed="false">Холодный</button>
+          <button class="filter-button" type="button" data-kind="hot" aria-pressed="false">Горячий</button>
+        </div>
+        <div class="dishes-grid" id="drink-list" data-category="drink"></div>
+      </section>
+
+      <section class="menu-category" aria-labelledby="dessert-title">
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">Сладкое завершение</p>
+            <h2 id="dessert-title">Десерты</h2>
+          </div>
+          <p>Небольшое угощение или полноценный десерт после обеда.</p>
+        </div>
+        <div class="filter-group" data-filter-group="dessert" role="group" aria-label="Фильтры категории «Десерты»">
+          <button class="filter-button" type="button" data-kind="small" aria-pressed="false">Маленькая порция</button>
+          <button class="filter-button" type="button" data-kind="medium" aria-pressed="false">Средняя порция</button>
+          <button class="filter-button" type="button" data-kind="large" aria-pressed="false">Большая порция</button>
+        </div>
+        <div class="dishes-grid" id="dessert-list" data-category="dessert"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <aside class="checkout-sticky container" id="checkout-panel" hidden aria-label="Переход к оформлению заказа">
+    <div class="checkout-sticky-info">
+      <span class="checkout-sticky-label">Ваш заказ</span>
+      <strong id="cart-count">0 блюд</strong>
+      <span class="checkout-sticky-total" id="checkout-total">0 ₽</span>
+      <small id="checkout-hint">Добавьте блюда для оформления</small>
+    </div>
+    <a class="checkout-sticky-link is-disabled" id="checkout-link" href="order.html" aria-disabled="true" tabindex="-1">
+      Перейти к оформлению <span aria-hidden="true">↗</span>
+    </a>
+  </aside>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-main">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="index.html#top">Food <span>Construct</span></a>
+        <p>Вкусные бизнес-ланчи с доставкой по Москве.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Контакты</h2>
+        <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+        <p><a href="mailto:hello@foodconstruct.ru">hello@foodconstruct.ru</a></p>
+        <p>Москва, доставка по городу</p>
+      </div>
+      <div class="footer-hours">
+        <h2>Время работы</h2>
+        <p>Понедельник — пятница</p>
+        <p>09:00 — 18:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Food Construct. Учебный проект.</p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/load-dishes.js"></script>
+  <script src="./js/render-dishes.js"></script>
+  <script src="./js/validation.js"></script>
+  <script src="./js/order.js"></script>
+  <script src="./js/filters.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
