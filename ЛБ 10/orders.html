@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="История заказов Food Construct: просмотр, редактирование и удаление заказов.">
+  <meta name="theme-color" content="#f7f4ef">
+  <title>Заказы — Food Construct</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./lunch.css">
+</head>
+<body class="lunch-page orders-history-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#top" aria-label="Food Construct — на главную">Food <span>Construct</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html#about">О нас</a>
+        <a href="lunch.html">Собрать ланч</a>
+        <a href="order.html">Оформить заказ</a>
+        <a class="active" href="orders.html" aria-current="page">Заказы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+    </div>
+  </header>
+
+  <main class="orders-history-main">
+    <div class="container">
+      <section class="orders-intro" aria-labelledby="orders-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Ваши покупки</p>
+        <h1 class="lunch-page-title" id="orders-title">История <span>заказов</span></h1>
+        <p class="lunch-lead">Здесь можно посмотреть состав предыдущих заказов, изменить данные или удалить заказ.</p>
+        <div class="orders-toolbar">
+          <span class="orders-count" id="orders-count">Загружаем заказы…</span>
+          <a class="orders-new-link" href="lunch.html">＋ Собрать новый ланч</a>
+        </div>
+        <p class="menu-load-status" id="orders-load-status" role="status" aria-live="polite">
+          Загружаем историю заказов…
+        </p>
+      </section>
+
+      <section class="orders-list-section" aria-label="Список заказов">
+        <div class="orders-list" id="orders-list"></div>
+        <div class="orders-empty" id="orders-empty" hidden>
+          <div class="orders-empty-icon" aria-hidden="true">⌁</div>
+          <h2>Пока нет заказов</h2>
+          <p>Когда вы оформите первый ланч, он появится в этом списке.</p>
+          <a class="orders-new-link" href="lunch.html">Перейти к меню <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="orders-toast-region" id="orders-toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="orders-modal-root"></div>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-main">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="index.html#top">Food <span>Construct</span></a>
+        <p>Вкусные бизнес-ланчи с доставкой по Москве.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Контакты</h2>
+        <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+        <p><a href="mailto:hello@foodconstruct.ru">hello@foodconstruct.ru</a></p>
+        <p>Москва, доставка по городу</p>
+      </div>
+      <div class="footer-hours">
+        <h2>Время работы</h2>
+        <p>Понедельник — пятница</p>
+        <p>09:00 — 18:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Food Construct. Учебный проект.</p>
+      <a href="#orders-title">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/load-dishes.js"></script>
+  <script src="./js/orders-history.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Food Construct — свежие бизнес-ланчи с доставкой в офис и домой. Соберите обед под свой вкус.">
+  <meta name="theme-color" content="#f7f4ef">
+  <title>Food Construct — вкусный обед без лишних забот</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+
+  <!-- Bootstrap 5: базовые стили и адаптивная сетка -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./landing.css">
+</head>
+<body>
+  <header class="landing-header">
+    <nav class="navbar navbar-expand-lg container py-3" aria-label="Основная навигация">
+      <a class="navbar-brand landing-brand" href="index.html#top" aria-label="Food Construct — на главную">
+        Food <span>Construct</span>
+      </a>
+
+      <button class="navbar-toggler landing-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false"
+        aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavigation">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#about">О нас</a></li>
+          <li class="nav-item"><a class="nav-link" href="#benefits">Преимущества</a></li>
+          <li class="nav-item"><a class="nav-link" href="lunch.html">Собрать ланч</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Оформить заказ</a></li>
+          <li class="nav-item"><a class="nav-link" href="orders.html">Заказы</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn btn-landing-outline ms-lg-3 mt-3 mt-lg-0" href="tel:+74950000000">+7 (495) 000-00-00</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero section -->
+    <section class="hero-section" id="about" aria-labelledby="hero-title">
+      <div class="container py-5 py-lg-6">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-lg-6">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Бизнес-ланчи с доставкой</p>
+            <h1 class="hero-title" id="hero-title">
+              Хороший обед —<br>
+              <span>хороший день.</span>
+            </h1>
+            <p class="hero-description">
+              Food Construct — сервис доставки бизнес-ланчей для тех, кто ценит своё время и любит вкусную еду.
+              Готовим из свежих продуктов, собираем сбалансированные наборы и привозим обед прямо к вам.
+            </p>
+            <div class="d-flex flex-column flex-sm-row align-items-sm-center gap-3 mt-4">
+              <a class="btn btn-landing-primary btn-lg" href="lunch.html">
+                Собрать свой ланч <span aria-hidden="true">↗</span>
+              </a>
+              <span class="hero-caption">Вкусно, сытно и без долгого ожидания</span>
+            </div>
+
+            <div class="row g-3 hero-stats mt-4" aria-label="Особенности сервиса">
+              <div class="col-4">
+                <strong>30–45</strong>
+                <span>минут доставка</span>
+              </div>
+              <div class="col-4">
+                <strong>5</strong>
+                <span>категорий меню</span>
+              </div>
+              <div class="col-4">
+                <strong>100%</strong>
+                <span>свежие продукты</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="hero-photo-wrap">
+              <img class="hero-photo img-fluid"
+                src="./assets/dishes/main-teriyaki.jpg"
+                alt="Курица терияки с рисом и овощами — пример бизнес-ланча"
+                width="1000" height="667">
+              <div class="hero-photo-note">
+                <span class="note-star" aria-hidden="true">✦</span>
+                <span><strong>Обед с заботой</strong><small>Каждый день для вас</small></span>
+              </div>
+              <span class="hero-photo-tag">Свежеприготовлено</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits section -->
+    <section class="benefits-section section-space" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="row justify-content-between align-items-end g-3 mb-4 mb-lg-5">
+          <div class="col-12 col-lg-7">
+            <p class="eyebrow">Почему выбирают нас</p>
+            <h2 class="section-title" id="benefits-title">Обедать с нами <span>удобно</span></h2>
+          </div>
+          <div class="col-12 col-lg-4">
+            <p class="section-intro mb-0">
+              Мы продумали детали, чтобы вы могли спокойно заниматься своими делами, пока мы готовим ваш обед.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="benefit-card h-100">
+              <span class="benefit-number">01</span>
+              <span class="benefit-icon" aria-hidden="true">🥗</span>
+              <h3>Свежие продукты</h3>
+              <p>Готовим каждый день и внимательно следим за качеством ингредиентов.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="benefit-card h-100">
+              <span class="benefit-number">02</span>
+              <span class="benefit-icon" aria-hidden="true">⏱</span>
+              <h3>Вовремя и удобно</h3>
+              <p>Привозим обеды в офис или домой в согласованный с вами промежуток времени.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="benefit-card h-100">
+              <span class="benefit-number">03</span>
+              <span class="benefit-icon" aria-hidden="true">🍽</span>
+              <h3>Выбор на каждый день</h3>
+              <p>В меню есть горячие блюда, салаты, напитки и десерты — можно собрать свой ланч.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular dishes section -->
+    <section class="popular-section section-space" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="row justify-content-between align-items-end g-3 mb-4 mb-lg-5">
+          <div class="col-12 col-lg-7">
+            <p class="eyebrow">Вкусное знакомство</p>
+            <h2 class="section-title" id="popular-title">Популярные <span>блюда</span></h2>
+          </div>
+          <div class="col-12 col-lg-4">
+            <p class="section-intro mb-0">Несколько любимых позиций, с которых можно начать знакомство с Food Construct.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="popular-card h-100">
+              <img src="./assets/dishes/main-teriyaki.jpg" class="img-fluid" alt="Курица терияки с рисом" width="800" height="600" loading="lazy">
+              <div class="popular-card-body">
+                <span class="dish-category">Горячее блюдо</span>
+                <h3>Курица терияки</h3>
+                <p>Куриное филе в соусе терияки с рисом и кунжутом.</p>
+                <strong>390 ₽</strong>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="popular-card h-100">
+              <img src="./assets/dishes/soup-pumpkin.jpg" class="img-fluid" alt="Крем-суп из тыквы" width="800" height="600" loading="lazy">
+              <div class="popular-card-body">
+                <span class="dish-category">Суп</span>
+                <h3>Крем-суп из тыквы</h3>
+                <p>Нежный суп из тыквы со сливками и хрустящими сухариками.</p>
+                <strong>220 ₽</strong>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="popular-card h-100">
+              <img src="./assets/dishes/salad-greek.jpg" class="img-fluid" alt="Греческий салат со свежими овощами" width="800" height="600" loading="lazy">
+              <div class="popular-card-body">
+                <span class="dish-category">Салат</span>
+                <h3>Греческий салат</h3>
+                <p>Свежие овощи, фета, маслины и лёгкая заправка.</p>
+                <strong>260 ₽</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a class="btn btn-landing-outline" href="lunch.html">Посмотреть всё меню <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA section -->
+    <section class="cta-section section-space" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel">
+          <div class="row align-items-center g-4 position-relative">
+            <div class="col-12 col-lg-8">
+              <p class="eyebrow eyebrow-light">Ваш обед начинается здесь</p>
+              <h2 id="cta-title">Соберите ланч <span>под себя</span></h2>
+              <p>Выберите любимые блюда, добавьте напиток и оформите доставку за несколько простых шагов.</p>
+            </div>
+            <div class="col-12 col-lg-4 text-lg-end">
+              <a class="btn btn-landing-light btn-lg" href="lunch.html">Перейти к меню <span aria-hidden="true">↗</span></a>
+            </div>
+            <span class="cta-decoration" aria-hidden="true">FC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback and contacts section -->
+    <section class="contact-section section-space" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5">
+            <p class="eyebrow">Мы на связи</p>
+            <h2 class="section-title" id="contacts-title">Есть вопрос?<br><span>Напишите нам.</span></h2>
+            <p class="section-intro mt-3">
+              Оставьте контакты и коротко расскажите, чем мы можем помочь. Мы подготовим письмо для отправки через вашу почтовую программу.
+            </p>
+
+            <div class="contact-details mt-4">
+              <div class="contact-detail">
+                <span class="contact-detail-icon" aria-hidden="true">☎</span>
+                <div><small>Телефон</small><a href="tel:+74950000000">+7 (495) 000-00-00</a></div>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-icon" aria-hidden="true">✉</span>
+                <div><small>Электронная почта</small><a href="mailto:hello@foodconstruct.ru">hello@foodconstruct.ru</a></div>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-icon" aria-hidden="true">⌖</span>
+                <div><small>Город доставки</small><span>Москва и ближайшие районы</span></div>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-icon" aria-hidden="true">◷</span>
+                <div><small>Время работы</small><span>Понедельник — пятница, 09:00–18:00</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <form class="feedback-form" id="feedback-form">
+              <h3>Форма обратной связи</h3>
+              <p>Заполните поля, и мы подготовим письмо с вашим обращением.</p>
+
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="feedback-name">Ваше имя</label>
+                  <input class="form-control" id="feedback-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться?" required minlength="2">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="feedback-email">Электронная почта</label>
+                  <input class="form-control" id="feedback-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="feedback-topic">Тема обращения</label>
+                  <select class="form-select" id="feedback-topic" name="topic" required>
+                    <option value="" selected disabled>Выберите тему</option>
+                    <option value="Вопрос по меню">Вопрос по меню</option>
+                    <option value="Доставка">Доставка</option>
+                    <option value="Корпоративный заказ">Корпоративный заказ</option>
+                    <option value="Другое">Другое</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="feedback-message">Сообщение</label>
+                  <textarea class="form-control" id="feedback-message" name="message" rows="5" placeholder="Напишите ваш вопрос..." required minlength="10"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" id="feedback-consent" type="checkbox" required>
+                    <label class="form-check-label" for="feedback-consent">Я согласен(на) на обработку указанных данных для ответа на обращение.</label>
+                  </div>
+                </div>
+                <div class="col-12 d-flex flex-column flex-sm-row align-items-sm-center gap-3">
+                  <button class="btn btn-landing-primary" type="submit">Подготовить письмо <span aria-hidden="true">↗</span></button>
+                  <span class="form-note">Откроется почтовое приложение</span>
+                </div>
+                <div class="col-12">
+                  <p class="feedback-status" id="feedback-status" role="status" aria-live="polite" hidden></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <div class="container py-4">
+      <div class="row align-items-center gy-3">
+        <div class="col-12 col-md-6">
+          <a class="footer-brand" href="#top">Food <span>Construct</span></a>
+          <p class="footer-copy mb-0">Вкусные бизнес-ланчи с доставкой по Москве.</p>
+        </div>
+        <div class="col-12 col-md-6 text-md-end">
+          <a class="footer-link" href="lunch.html">Собрать ланч</a>
+          <a class="footer-link ms-3" href="orders.html">История заказов</a>
+          <p class="footer-copy mt-2 mb-0">© 2026 Food Construct. Учебный проект.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./landing.js"></script>
+</body>
+</html>
