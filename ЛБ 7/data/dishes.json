@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "category": "soup",
+    "count": "280 г",
+    "image": "/images/dishes/soup-pumpkin.jpg",
+    "keyword": "pumpkin_cream_soup",
+    "kind": "veg",
+    "name": "Крем-суп из тыквы",
+    "price": 220
+  },
+  {
+    "id": 2,
+    "category": "soup",
+    "count": "300 г",
+    "image": "/images/dishes/soup-borscht.jpg",
+    "keyword": "borscht",
+    "kind": "meat",
+    "name": "Борщ со сметаной",
+    "price": 240
+  },
+  {
+    "id": 3,
+    "category": "soup",
+    "count": "300 г",
+    "image": "/images/dishes/soup-chicken-noodle.jpg",
+    "keyword": "chicken_noodle_soup",
+    "kind": "meat",
+    "name": "Куриный суп с лапшой",
+    "price": 230
+  },
+  {
+    "id": 4,
+    "category": "soup",
+    "count": "300 г",
+    "image": "/images/dishes/soup-ukha.jpg",
+    "keyword": "fish_ukha",
+    "kind": "fish",
+    "name": "Уха с лососем и зеленью",
+    "price": 290
+  },
+  {
+    "id": 5,
+    "category": "soup",
+    "count": "300 г",
+    "image": "/images/dishes/soup-seafood-tomato.jpg",
+    "keyword": "seafood_tomato_soup",
+    "kind": "fish",
+    "name": "Томатный суп с морепродуктами",
+    "price": 320
+  },
+  {
+    "id": 6,
+    "category": "soup",
+    "count": "280 г",
+    "image": "/images/dishes/soup-carrot-cream.jpg",
+    "keyword": "carrot_cream_soup",
+    "kind": "veg",
+    "name": "Морковный крем-суп",
+    "price": 210
+  },
+  {
+    "id": 7,
+    "category": "main",
+    "count": "320 г",
+    "image": "/images/dishes/main-teriyaki.jpg",
+    "keyword": "teriyaki_chicken",
+    "kind": "meat",
+    "name": "Курица терияки с рисом",
+    "price": 390
+  },
+  {
+    "id": 8,
+    "category": "main",
+    "count": "310 г",
+    "image": "/images/dishes/main-salmon.jpg",
+    "keyword": "salmon_vegetables",
+    "kind": "fish",
+    "name": "Лосось с овощами",
+    "price": 490
+  },
+  {
+    "id": 9,
+    "category": "main",
+    "count": "330 г",
+    "image": "/images/dishes/main-cutlet.jpg",
+    "keyword": "homemade_cutlet",
+    "kind": "meat",
+    "name": "Домашняя котлета с пюре",
+    "price": 360
+  },
+  {
+    "id": 10,
+    "category": "main",
+    "count": "310 г",
+    "image": "/images/dishes/main-cod.jpg",
+    "keyword": "cod_lemon",
+    "kind": "fish",
+    "name": "Запечённая треска с лимоном",
+    "price": 450
+  },
+  {
+    "id": 11,
+    "category": "main",
+    "count": "300 г",
+    "image": "/images/dishes/main-mushroom-stroganoff.jpg",
+    "keyword": "mushroom_stroganoff",
+    "kind": "veg",
+    "name": "Грибной строганов с пюре",
+    "price": 340
+  },
+  {
+    "id": 12,
+    "category": "main",
+    "count": "280 г",
+    "image": "/images/dishes/main-ratatouille.jpg",
+    "keyword": "vegetable_ratatouille",
+    "kind": "veg",
+    "name": "Овощной рататуй",
+    "price": 320
+  },
+  {
+    "id": 13,
+    "category": "salad",
+    "count": "230 г",
+    "image": "/images/dishes/salad-tuna.jpg",
+    "keyword": "tuna_salad",
+    "kind": "fish",
+    "name": "Салат с тунцом и яйцом",
+    "price": 330
+  },
+  {
+    "id": 14,
+    "category": "salad",
+    "count": "230 г",
+    "image": "/images/dishes/salad-chicken.jpg",
+    "keyword": "chicken_salad",
+    "kind": "meat",
+    "name": "Салат с курицей и сухариками",
+    "price": 290
+  },
+  {
+    "id": 15,
+    "category": "salad",
+    "count": "220 г",
+    "image": "/images/dishes/salad-greek.jpg",
+    "keyword": "greek_salad",
+    "kind": "veg",
+    "name": "Греческий салат",
+    "price": 260
+  },
+  {
+    "id": 16,
+    "category": "salad",
+    "count": "200 г",
+    "image": "/images/dishes/salad-caprese.jpg",
+    "keyword": "caprese",
+    "kind": "veg",
+    "name": "Капрезе с томатами и моцареллой",
+    "price": 290
+  },
+  {
+    "id": 17,
+    "category": "salad",
+    "count": "210 г",
+    "image": "/images/dishes/salad-avocado.jpg",
+    "keyword": "avocado_cucumber_salad",
+    "kind": "veg",
+    "name": "Салат с авокадо и огурцом",
+    "price": 280
+  },
+  {
+    "id": 18,
+    "category": "salad",
+    "count": "210 г",
+    "image": "/images/dishes/salad-beet.jpg",
+    "keyword": "beet_walnut_salad",
+    "kind": "veg",
+    "name": "Салат из свёклы с орехами",
+    "price": 240
+  },
+  {
+    "id": 19,
+    "category": "drink",
+    "count": "250 мл",
+    "image": "/images/dishes/drink-berry-mors.jpg",
+    "keyword": "berry_mors",
+    "kind": "cold",
+    "name": "Ягодный морс",
+    "price": 120
+  },
+  {
+    "id": 20,
+    "category": "drink",
+    "count": "250 мл",
+    "image": "/images/dishes/drink-orange-juice.jpg",
+    "keyword": "orange_juice",
+    "kind": "cold",
+    "name": "Апельсиновый сок",
+    "price": 150
+  },
+  {
+    "id": 21,
+    "category": "drink",
+    "count": "300 мл",
+    "image": "/images/dishes/drink-lemonade.jpg",
+    "keyword": "mint_lemonade",
+    "kind": "cold",
+    "name": "Лимонад с мятой",
+    "price": 140
+  },
+  {
+    "id": 22,
+    "category": "drink",
+    "count": "250 мл",
+    "image": "/images/dishes/drink-black-tea.jpg",
+    "keyword": "black_tea",
+    "kind": "hot",
+    "name": "Чёрный чай с лимоном",
+    "price": 90
+  },
+  {
+    "id": 23,
+    "category": "drink",
+    "count": "200 мл",
+    "image": "/images/dishes/drink-cappuccino.jpg",
+    "keyword": "cappuccino",
+    "kind": "hot",
+    "name": "Капучино",
+    "price": 170
+  },
+  {
+    "id": 24,
+    "category": "drink",
+    "count": "300 мл",
+    "image": "/images/dishes/drink-hot-berry-tea.jpg",
+    "keyword": "hot_berry_tea",
+    "kind": "hot",
+    "name": "Горячий ягодный чай",
+    "price": 160
+  },
+  {
+    "id": 25,
+    "category": "dessert",
+    "count": "80 г",
+    "image": "/images/dishes/dessert-truffles.jpg",
+    "keyword": "chocolate_truffles",
+    "kind": "small",
+    "name": "Шоколадные трюфели",
+    "price": 180
+  },
+  {
+    "id": 26,
+    "category": "dessert",
+    "count": "90 г",
+    "image": "/images/dishes/dessert-macarons.jpg",
+    "keyword": "macarons",
+    "kind": "small",
+    "name": "Пирожные макарон",
+    "price": 210
+  },
+  {
+    "id": 27,
+    "category": "dessert",
+    "count": "120 г",
+    "image": "/images/dishes/dessert-panna-cotta.jpg",
+    "keyword": "panna_cotta",
+    "kind": "small",
+    "name": "Панна-котта с ягодами",
+    "price": 190
+  },
+  {
+    "id": 28,
+    "category": "dessert",
+    "count": "160 г",
+    "image": "/images/dishes/dessert-cheesecake.jpg",
+    "keyword": "cheesecake",
+    "kind": "medium",
+    "name": "Чизкейк с ягодным соусом",
+    "price": 280
+  },
+  {
+    "id": 29,
+    "category": "dessert",
+    "count": "170 г",
+    "image": "/images/dishes/dessert-strudel.jpg",
+    "keyword": "apple_strudel",
+    "kind": "medium",
+    "name": "Яблочный штрудель",
+    "price": 260
+  },
+  {
+    "id": 30,
+    "category": "dessert",
+    "count": "240 г",
+    "image": "/images/dishes/dessert-napoleon.jpg",
+    "keyword": "napoleon_cake",
+    "kind": "large",
+    "name": "Торт «Наполеон»",
+    "price": 350
+  }
+]
